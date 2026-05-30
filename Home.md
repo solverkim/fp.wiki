@@ -1,2 +1,2 @@
 Welcome to the fp wiki!
-안녕
+git 명령어
